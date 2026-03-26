@@ -8,7 +8,7 @@ O objetivo desta atividade foi criar um banco de dados para um serviço de RH de
 ### 🛠️ Tecnologias Utilizadas
 * **MySQL Workbench**
 * **Linguagem SQL**
-* **Sistema Operacional:** Linux Fedora 43
+* **Sistema Operacional:** Linux 
 
 ### 📋 Funcionalidades do Script:
 * Criação do Banco de Dados `db_rh`.
