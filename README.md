@@ -1,21 +1,48 @@
-# 📊 Banco de Dados - Atividades de Aprendizado
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Database](https://img.shields.io/badge/Database-003B57?style=for-the-badge&logo=database&logoColor=white)
 
-Este repositório contém os scripts SQL desenvolvidos durante o bOOTCAMP GENERATION. Aqui organizo minhas atividades práticas de modelagem e manipulação de dados.
+# 🗂️ Banco de Dados - Sistema de RH
 
-## 🚀 Atividade 01: Sistema de RH
-O objetivo desta atividade foi criar um banco de dados para um serviço de RH de uma empresa, onde os dados dos colaboradores são armazenados.
+Sistema de gestão de Recursos Humanos desenvolvido em **MySQL** durante o Bootcamp Generation Brasil.
 
-### 🛠️ Tecnologias Utilizadas
-* **MySQL Workbench**
-* **Linguagem SQL**
-* **Sistema Operacional:** Linux 
+## 🎯 Objetivo
 
-### 📋 Funcionalidades do Script:
-* Criação do Banco de Dados `db_rh`.
-* Criação da tabela `tb_colaboradores` com atributos (nome, cargo, salário, etc).
-* Inserção de dados para teste.
-* Consultas (SELECT) filtrando colaboradores com salários maiores e menores que R$ 2000,00.
-* Atualização de dados cadastrais.
+Criar um banco de dados completo para armazenamento e gestão de dados de colaboradores de uma empresa.
 
----
-**Desenvolvido por:** [Tais Duarte Bernardi](https://github.com/Duartetais)
+## 🛠️ Tecnologias
+
+- **MySQL Workbench** (modelagem visual)
+- **SQL** (DDL, DML, DQL)
+- **Linux** (ambiente de desenvolvimento)
+
+## 📋 Funcionalidades
+
+### 🏢 Sistema de RH
+- ✅ Criação do banco de dados `db_rh`
+- ✅ Tabela `tb_colaboradores` com atributos completos (nome, cargo, salário...)
+- ✅ Inserção de dados para testes
+- ✅ Consultas `SELECT` com filtros de salário
+- ✅ Filtros: colaboradores com salários > R$ 2.000,00 e < R$ 2.000,00
+- ✅ Atualização de dados cadastrais
+
+## 🚀 Como Executar
+
+```bash
+# Clone o repositório
+git clone https://github.com/Duartetais/mysql-rh-system.git
+
+# Execute no MySQL
+mysql -u seu_usuario -p < db_rh.sql
+```
+
+## 🔗 Conecte-se Comigo
+
+<div align="left">
+<a href="https://linkedin.com/in/Duartetais" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+  
+<a href="https://github.com/Duartetais" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+</div>
